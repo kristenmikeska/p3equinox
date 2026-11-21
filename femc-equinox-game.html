@@ -10,7 +10,8 @@
   <!-- Persona 3: Equinox on the Solstice engine (EQUINOX-TECH.md). config.js first: the engine reads FEMC_GAME_CONFIG.
        The title is femc-equinox.html; this page is reached with ?go=new / ?go=continue. Stylesheets are blood-red copies made by
        tools/equinox-css.py. Data: Equinox's calendar, flags and story; the shared town (places, jobs, clubs, classes, gifts). -->
-  <script src="assets/femc/equinox/config.js?v=19"></script>
+  <script src="assets/femc/equinox/config.js?v=21"></script>
+  <script src="assets/femc/equinox/recolor.js?v=1"></script>
   <script src="femc-mode.js?v=104"></script>
   <title>Persona 3: Equinox</title>
   <link rel="icon" href="assets/femc/equinox/art/equinox-icon.svg?v=1" type="image/svg+xml">
@@ -50,7 +51,7 @@
   <script src="assets/femc/battle/build.js?v=26"></script>
   <script src="assets/femc/battle/bonds.js?v=9"></script>
   <script src="assets/femc/battle/tartarus.js?v=9"></script>
-  <script src="assets/femc/equinox/battle/well.js?v=3"></script>
+  <script src="assets/femc/equinox/battle/well.js?v=4"></script>
   <script src="assets/femc/equinox/battle/fighters.js?v=6"></script>
   <script src="assets/femc/battle/art/echoes/index.js?v=26"></script>
   <script src="assets/femc/battle/echoes.js?v=2"></script>
@@ -60,7 +61,7 @@
   <script src="assets/femc/battle/save.js?v=23"></script>
   <script src="assets/femc/battle/sun.js?v=5"></script>
   <!-- Content: calendar, stats, places, jobs, story, questions, texts, then the social links. -->
-  <script src="assets/femc/equinox/data/calendar.js?v=6"></script>
+  <script src="assets/femc/equinox/data/calendar.js?v=7"></script>
   <script src="assets/femc/game/data/stats.js?v=4"></script>
   <script src="assets/femc/game/data/places.js?v=78"></script>
   <script src="assets/femc/equinox/data/places-extra.js?v=3"></script>
@@ -75,17 +76,19 @@
   <script src="assets/femc/game/data/job-scenes-more-b.js?v=4"></script>
   <script src="assets/femc/game/data/job-scenes-more-c.js?v=5"></script>
   <script src="assets/femc/game/data/clubs.js?v=4"></script>
-  <script src="assets/femc/equinox/data/flags.js?v=13"></script>
+  <script src="assets/femc/equinox/data/flags.js?v=14"></script>
   <script src="assets/femc/game/data/questions.js?v=2"></script>
   <script src="assets/femc/equinox/data/prologue.js?v=7"></script>
-  <script src="assets/femc/equinox/data/story-opening.js?v=5"></script>
+  <script src="assets/femc/equinox/data/story-opening.js?v=6"></script>
   <script src="assets/femc/equinox/data/story-act1.js?v=4"></script>
   <script src="assets/femc/equinox/data/story-act2.js?v=4"></script>
   <script src="assets/femc/equinox/data/story-act3.js?v=5"></script>
   <script src="assets/femc/equinox/data/story-act4.js?v=10"></script>
+  <script src="assets/femc/equinox/data/story-act5.js?v=1"></script>
+  <script src="assets/femc/equinox/data/endings.js?v=1"></script>
   <script src="assets/femc/equinox/data/links.js?v=2"></script>
   <!-- Written links (after the stubs: a written file with the same id replaces its stub, core.js indexLinks). -->
-  <script src="assets/femc/equinox/data/links/mrsoka.js?v=12"></script>
+  <script src="assets/femc/equinox/data/links/mrsoka.js?v=13"></script>
   <script src="assets/femc/equinox/data/links/hanni.js?v=7"></script>
   <script src="assets/femc/equinox/data/links/hyein.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/elizabeth.js?v=10"></script>
@@ -96,29 +99,29 @@
   <script src="assets/femc/equinox/data/links/jungwon.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/jihoon.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/mitsuru.js?v=9"></script>
-  <script src="assets/femc/equinox/data/links/yukari.js?v=10"></script>
+  <script src="assets/femc/equinox/data/links/yukari.js?v=11"></script>
   <script src="assets/femc/equinox/data/links/aigis.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/junpei.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/ken-koromaru.js?v=9"></script>
   <script src="assets/femc/equinox/data/links/yunjin.js?v=12"></script>
   <script src="assets/femc/equinox/data/links/jaehyun.js?v=9"></script>
   <script src="assets/femc/equinox/data/links/cherry.js?v=9"></script>
-  <script src="assets/femc/equinox/data/links/rio-saori.js?v=8"></script>
+  <script src="assets/femc/equinox/data/links/rio-saori.js?v=9"></script>
   <script src="assets/femc/equinox/data/links/chaewon.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/sakura.js?v=6"></script>
   <script src="assets/femc/equinox/data/links/kazuha.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/eunchae.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/mark.js?v=4"></script>
-  <script src="assets/femc/equinox/data/links/danielle.js?v=5"></script>
+  <script src="assets/femc/equinox/data/links/danielle.js?v=6"></script>
   <script src="assets/femc/equinox/data/links/jaemin-sunoo.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/trio.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/parents-runners.js?v=3"></script>
   <script src="assets/femc/equinox/data/links/parents-strangers.js?v=3"></script>
   <script src="assets/femc/equinox/data/links/parents-hoax.js?v=3"></script>
   <script src="assets/femc/equinox/data/links/hateclub.js?v=5"></script>
-  <script src="assets/femc/equinox/data/links/fuuka-chenle.js?v=5"></script>
+  <script src="assets/femc/equinox/data/links/fuuka-chenle.js?v=6"></script>
   <!-- Engine: rules, the scene player, the field menu, then the screens. pad.js (controllers) last. -->
-  <script src="assets/femc/game/core.js?v=107"></script>
+  <script src="assets/femc/game/core.js?v=108"></script>
   <script src="assets/femc/game/weather.js?v=4"></script>
   <script src="assets/femc/game/scene.js?v=53"></script>
   <script src="assets/femc/game/match.js?v=1"></script>
@@ -142,7 +145,7 @@
   <script src="assets/femc/game/booth.js?v=4"></script>
   <script src="assets/femc/game/echoes-ui.js?v=3"></script>
   <script src="assets/femc/equinox/import.js?v=1"></script>
-  <script src="assets/femc/game/ui.js?v=94"></script>
+  <script src="assets/femc/game/ui.js?v=95"></script>
   <script src="assets/femc/game/tips.js?v=3"></script>
   <script src="assets/femc/battle/pad.js?v=3"></script>
 </body>
