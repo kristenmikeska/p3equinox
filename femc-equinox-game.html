@@ -38,7 +38,9 @@
   <link rel="stylesheet" href="assets/femc/equinox/css/boutique.css?v=4">
   <link rel="stylesheet" href="assets/femc/equinox/game.css?v=10">
   <!-- Equilux in game (Nov 20 2026): the approved mockup's menu, dialogue, clock HUD and time passing (EQUINOX-TECH.md). -->
-  <link rel="stylesheet" href="assets/femc/equinox/ui.css?v=5">
+  <link rel="stylesheet" href="assets/femc/equinox/ui.css?v=6">
+  <!-- The sign-out book (Nov 23 2026): the save / load screen (EQUINOX-TECH.md). -->
+  <link rel="stylesheet" href="assets/femc/equinox/ledger.css?v=1">
 </head>
 <body class="g-page">
   <div id="g-app" aria-label="Persona 3: Equinox"></div>
@@ -46,7 +48,7 @@
   <!-- Art indexes, and the battle game's data, rules and save shape (the field menu reads levels, Personas and gear through
        them; the fights themselves run in femc-battle.html?embed=1 inside this page). -->
   <script src="assets/femc/portraits/index.js?v=170"></script>
-  <script src="assets/femc/portraits/scale.js?v=193"></script>
+  <script src="assets/femc/portraits/scale.js?v=194"></script>
   <script src="assets/femc/portraits/place.js?v=24"></script>
   <script src="assets/femc/tarot/index.js?v=132"></script>
   <script src="assets/femc/battle/data.js?v=44"></script>
@@ -66,7 +68,7 @@
   <script src="assets/femc/equinox/data/calendar.js?v=8"></script>
   <script src="assets/femc/game/data/stats.js?v=4"></script>
   <script src="assets/femc/game/data/places.js?v=78"></script>
-  <script src="assets/femc/equinox/data/places-extra.js?v=6"></script>
+  <script src="assets/femc/equinox/data/places-extra.js?v=7"></script>
   <script src="assets/femc/game/data/gifts.js?v=1"></script>
   <script src="assets/femc/game/data/gifts-links-1.js?v=1"></script>
   <script src="assets/femc/game/data/gifts-links-2.js?v=1"></script>
@@ -92,8 +94,8 @@
   <script src="assets/femc/equinox/data/links.js?v=2"></script>
   <!-- Written links (after the stubs: a written file with the same id replaces its stub, core.js indexLinks). -->
   <script src="assets/femc/equinox/data/links/mrsoka.js?v=14"></script>
-  <script src="assets/femc/equinox/data/links/hanni.js?v=8"></script>
-  <script src="assets/femc/equinox/data/links/hyein.js?v=9"></script>
+  <script src="assets/femc/equinox/data/links/hanni.js?v=9"></script>
+  <script src="assets/femc/equinox/data/links/hyein.js?v=10"></script>
   <script src="assets/femc/equinox/data/links/elizabeth.js?v=12"></script>
   <script src="assets/femc/equinox/data/links/akihiko.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/shinjiro.js?v=8"></script>
@@ -107,23 +109,23 @@
   <script src="assets/femc/equinox/data/links/junpei.js?v=9"></script>
   <script src="assets/femc/equinox/data/links/ken-koromaru.js?v=10"></script>
   <script src="assets/femc/equinox/data/links/yunjin.js?v=13"></script>
-  <script src="assets/femc/equinox/data/links/jaehyun.js?v=10"></script>
+  <script src="assets/femc/equinox/data/links/jaehyun.js?v=11"></script>
   <script src="assets/femc/equinox/data/links/cherry.js?v=11"></script>
   <script src="assets/femc/equinox/data/links/rio-saori.js?v=10"></script>
   <script src="assets/femc/equinox/data/links/chaewon.js?v=7"></script>
   <script src="assets/femc/equinox/data/links/sakura.js?v=7"></script>
   <script src="assets/femc/equinox/data/links/kazuha.js?v=6"></script>
-  <script src="assets/femc/equinox/data/links/eunchae.js?v=7"></script>
+  <script src="assets/femc/equinox/data/links/eunchae.js?v=8"></script>
   <script src="assets/femc/equinox/data/links/mark.js?v=5"></script>
   <script src="assets/femc/equinox/data/links/danielle.js?v=8"></script>
-  <script src="assets/femc/equinox/data/links/jaemin-sunoo.js?v=6"></script>
+  <script src="assets/femc/equinox/data/links/jaemin-sunoo.js?v=7"></script>
   <script src="assets/femc/equinox/data/links/trio.js?v=6"></script>
   <script src="assets/femc/equinox/data/links/parents-runners.js?v=4"></script>
   <script src="assets/femc/equinox/data/links/parents-strangers.js?v=4"></script>
   <script src="assets/femc/equinox/data/links/parents-hoax.js?v=4"></script>
-  <script src="assets/femc/equinox/data/links/hateclub.js?v=6"></script>
-  <script src="assets/femc/equinox/data/links/fuuka-chenle.js?v=7"></script>
-  <script src="assets/femc/equinox/data/links/hanne.js?v=2"></script>
+  <script src="assets/femc/equinox/data/links/hateclub.js?v=7"></script>
+  <script src="assets/femc/equinox/data/links/fuuka-chenle.js?v=8"></script>
+  <script src="assets/femc/equinox/data/links/hanne.js?v=3"></script>
   <!-- Side life (Nov 22): the old customs (holiday invites), who stays up (late nights), walk me home (routines). After the
        link files (they add to the written links), before core.js (indexLinks reads them at load). -->
   <script src="assets/femc/equinox/data/customs.js?v=1"></script>
@@ -157,6 +159,7 @@
   <script src="assets/femc/game/ui.js?v=95"></script>
   <script src="assets/femc/game/tips.js?v=3"></script>
   <script src="assets/femc/equinox/ui.js?v=4"></script>
+  <script src="assets/femc/equinox/ledger.js?v=1"></script>
   <!-- The Thread (all of Solar's bonds as one rope) and wrong days (small uncanny slips in ordinary days), Nov 23: EQUINOX-TECH.md. -->
   <script src="assets/femc/equinox/data/wrong-days.js?v=1"></script>
   <script src="assets/femc/equinox/thread.js?v=1"></script>
