@@ -130,6 +130,13 @@
   <script src="assets/femc/equinox/data/school-days.js?v=11"></script>
   <script src="assets/femc/equinox/data/story-remember.js?v=2"></script>
   <script src="assets/femc/equinox/data/endings.js?v=6"></script>
+  <!-- Act VI (Dec 16 2026; EQUINOX-TECH.md "Act VI groundwork"): every event in these carries flag: 'eqx-s6-begun', so loading
+       them on every save is harmless. endings-act6.js reads endings.js's window.FEMC_EQX_ENDINGS. A file not written yet 404s
+       and nothing else changes. -->
+  <script src="assets/femc/equinox/data/story-act6-a.js?v=1"></script>
+  <script src="assets/femc/equinox/data/story-act6-b.js?v=1"></script>
+  <script src="assets/femc/equinox/data/story-act6-c.js?v=1"></script>
+  <script src="assets/femc/equinox/data/endings-act6.js?v=1"></script>
   <script src="assets/femc/equinox/data/texts.js?v=8"></script>
   <script src="assets/femc/equinox/data/links.js?v=4"></script>
   <!-- Written links (after the stubs: a written file with the same id replaces its stub, core.js indexLinks). -->
@@ -182,6 +189,10 @@
   <script src="assets/femc/equinox/data/import-echoes.js?v=3"></script>
   <script src="assets/femc/equinox/data/living.js?v=9"></script>
   <script src="assets/femc/equinox/data/late-hangouts.js?v=3"></script>
+  <!-- Act VI ranks past the old tops (FEMC_GAME_LINK_EXTRAS, before core.js), in this order: each appends the next ranks. -->
+  <script src="assets/femc/equinox/data/links-act6-a.js?v=1"></script>
+  <script src="assets/femc/equinox/data/links-act6-b.js?v=1"></script>
+  <script src="assets/femc/equinox/data/links-act6-c.js?v=1"></script>
   <script src="assets/femc/equinox/data/birthdays.js?v=6"></script>
   <script src="assets/femc/equinox/data/rank-texts.js?v=6"></script>
   <script src="assets/femc/equinox/data/rank-lines.js?v=1"></script>
